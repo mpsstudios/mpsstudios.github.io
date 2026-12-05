@@ -1,0 +1,168 @@
+{
+ "version": 1,
+ "updated": "2026-12-05",
+ "base": "https://mpsstudios.github.io/",
+ "games": [
+  {
+   "id": "boltpop",
+   "pkg": "com.mpsstudios.boltpop",
+   "name": "Bolt Pop",
+   "icon": "img-boltpop-icon.webp",
+   "tag": {
+    "en": "Screw puzzle: unscrew and sort by colour",
+    "el": "Παζλ με βίδες: ξεβίδωσε και ταξινόμησε",
+    "es": "Puzle de tornillos: desatornilla y ordena",
+    "pt-BR": "Puzzle de parafusos: desparafuse e separe",
+    "fr": "Puzzle de vis : dévissez et triez",
+    "de": "Schrauben-Puzzle: lösen und sortieren",
+    "it": "Puzzle di viti: svita e ordina",
+    "ru": "Головоломка с винтами: откручивай и сортируй",
+    "tr": "Vida bulmacası: sök ve renge göre sırala",
+    "pl": "Puzzle ze śrubkami: odkręcaj i sortuj",
+    "id": "Puzzle sekrup: lepas dan sortir warna",
+    "ja": "ネジパズル：外して色ごとに仕分け"
+   }
+  },
+  {
+   "id": "elixia",
+   "pkg": "com.mpsstudios.elixia",
+   "name": "Elixia",
+   "icon": "img-elixia-icon.webp",
+   "tag": {
+    "en": "Magic potion water sort puzzle",
+    "el": "Παζλ ταξινόμησης με μαγικά φίλτρα",
+    "es": "Puzle de ordenar pociones mágicas",
+    "pt-BR": "Puzzle de ordenar poções mágicas",
+    "fr": "Puzzle de tri de potions magiques",
+    "de": "Zaubertrank-Sortierpuzzle",
+    "it": "Puzzle per ordinare pozioni magiche",
+    "ru": "Сортировка волшебных зелий",
+    "tr": "Sihirli iksir sıralama bulmacası",
+    "pl": "Sortowanie magicznych mikstur",
+    "id": "Puzzle sortir ramuan ajaib",
+    "ja": "魔法のポーション仕分けパズル"
+   }
+  },
+  {
+   "id": "starwake",
+   "pkg": "com.mpsstudios.starwake",
+   "name": "Starwake",
+   "icon": "img-starwake-icon.webp",
+   "tag": {
+    "en": "Idle story: wake 100 floating islands",
+    "el": "Idle ιστορία: ξύπνα 100 νησιά",
+    "es": "Historia idle: despierta 100 islas",
+    "pt-BR": "História idle: acorde 100 ilhas",
+    "fr": "Histoire idle : réveillez 100 îles",
+    "de": "Idle-Geschichte: wecke 100 Inseln",
+    "it": "Storia idle: risveglia 100 isole",
+    "ru": "Idle-история: разбуди 100 островов",
+    "tr": "Idle hikâye: 100 adayı uyandır",
+    "pl": "Historia idle: obudź 100 wysp",
+    "id": "Cerita idle: bangunkan 100 pulau",
+    "ja": "放置ストーリー：100の島を目覚めさせよう"
+   }
+  },
+  {
+   "id": "juggle",
+   "pkg": "com.MPS_Studios.Juggle_Hustle",
+   "name": "Juggle Hustle 3D",
+   "icon": "img-jugglehustle-icon.webp",
+   "tag": {
+    "en": "Tap to keep the ball in the air",
+    "el": "Πάτα για να μένει η μπάλα στον αέρα",
+    "es": "Toca para mantener el balón en el aire",
+    "pt-BR": "Toque para manter a bola no ar",
+    "fr": "Touchez pour garder le ballon en l'air",
+    "de": "Tippe, um den Ball in der Luft zu halten",
+    "it": "Tocca per tenere la palla in aria",
+    "ru": "Нажимай, чтобы мяч не упал",
+    "tr": "Topu havada tutmak için dokun",
+    "pl": "Stukaj, by piłka była w powietrzu",
+    "id": "Ketuk agar bola tetap di udara",
+    "ja": "タップでボールを落とさずキープ"
+   }
+  },
+  {
+   "id": "threesecondsbefore",
+   "pkg": "com.mpsstudios.threesecondsbefore",
+   "name": "3 Seconds Before",
+   "icon": "img-3sb-icon.webp",
+   "tag": {
+    "en": "Rewind time, move one thing, save everyone",
+    "el": "Γύρνα τον χρόνο πίσω και σώσε όλους",
+    "es": "Retrocede el tiempo y sálvalos a todos",
+    "pt-BR": "Volte o tempo e salve todo mundo",
+    "fr": "Remontez le temps et sauvez tout le monde",
+    "de": "Spul die Zeit zurück und rette alle",
+    "it": "Torna indietro nel tempo e salva tutti",
+    "ru": "Отмотай время и спаси всех",
+    "tr": "Zamanı geri sar ve herkesi kurtar",
+    "pl": "Cofnij czas i uratuj wszystkich",
+    "id": "Mundurkan waktu dan selamatkan semua",
+    "ja": "時間を巻き戻してみんなを救え"
+   }
+  },
+  {
+   "id": "daywhirl",
+   "pkg": "com.mpsstudios.daywhirl",
+   "name": "Daywhirl",
+   "icon": "img-daywhirl-icon.webp",
+   "tag": {
+    "en": "Relaxing day & night planet puzzle",
+    "el": "Χαλαρωτικό παζλ μέρας και νύχτας",
+    "es": "Puzle relajante de día y noche",
+    "pt-BR": "Puzzle relaxante de dia e noite",
+    "fr": "Puzzle relaxant jour et nuit",
+    "de": "Entspannendes Tag-und-Nacht-Puzzle",
+    "it": "Puzzle rilassante giorno e notte",
+    "ru": "Расслабляющий пазл дня и ночи",
+    "tr": "Rahatlatıcı gece-gündüz bulmacası",
+    "pl": "Relaksujące puzzle dnia i nocy",
+    "id": "Puzzle santai siang dan malam",
+    "ja": "癒しの昼と夜のパズル"
+   }
+  },
+  {
+   "id": "sofiquiz",
+   "pkg": "com.mpsstudios.sofiquiz",
+   "name": "Sofi World Quiz",
+   "icon": "img-sofi-icon.webp",
+   "tag": {
+    "en": "Flags, capitals and proverbs quiz",
+    "el": "Κουίζ με σημαίες, πρωτεύουσες, παροιμίες",
+    "es": "Quiz de banderas, capitales y refranes",
+    "pt-BR": "Quiz de bandeiras, capitais e provérbios",
+    "fr": "Quiz drapeaux, capitales et proverbes",
+    "de": "Quiz: Flaggen, Hauptstädte, Sprichwörter",
+    "it": "Quiz di bandiere, capitali e proverbi",
+    "ru": "Викторина: флаги, столицы, пословицы",
+    "tr": "Bayrak, başkent ve atasözü bilgi yarışması",
+    "pl": "Quiz: flagi, stolice i przysłowia",
+    "id": "Kuis bendera, ibu kota, dan peribahasa",
+    "ja": "国旗・首都・ことわざクイズ"
+   }
+  },
+  {
+   "id": "loopyisles",
+   "pkg": "com.mpsstudios.loopyisles",
+   "name": "Loopy Isles",
+   "icon": "img-loopyisles-icon.webp",
+   "tag": {
+    "en": "Island adventure (18+)",
+    "el": "Περιπέτεια στα νησιά (18+)",
+    "es": "Aventura en las islas (18+)",
+    "pt-BR": "Aventura nas ilhas (18+)",
+    "fr": "Aventure sur les îles (18+)",
+    "de": "Insel-Abenteuer (18+)",
+    "it": "Avventura sulle isole (18+)",
+    "ru": "Островное приключение (18+)",
+    "tr": "Ada macerası (18+)",
+    "pl": "Wyspiarska przygoda (18+)",
+    "id": "Petualangan pulau (18+)",
+    "ja": "アイランドアドベンチャー（18+）"
+   },
+   "adult": true
+  }
+ ]
+}
