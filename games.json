@@ -1,8 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "base": "https://mpsstudios.github.io/",
  "games": [
+  {
+   "id": "holekingdom",
+   "pkg": "com.mpsstudios.holekingdom",
+   "name": "Hole Kingdom",
+   "icon": "img-holekingdom-icon.webp",
+   "tag": {
+    "en": "Swallow, grow and build your kingdom",
+    "el": "Κατάπιε, μεγάλωσε και χτίσε το βασίλειό σου",
+    "es": "Traga, crece y construye tu reino",
+    "pt-BR": "Engula, cresça e construa seu reino",
+    "fr": "Avale, grandis et bâtis ton royaume",
+    "de": "Schlucken, wachsen, Königreich bauen",
+    "it": "Inghiotti, cresci e costruisci il regno",
+    "ru": "Глотай, расти и строй королевство",
+    "tr": "Yut, büyü ve krallığını kur",
+    "pl": "Połykaj, rośnij i buduj królestwo",
+    "id": "Telan, tumbuh, dan bangun kerajaanmu",
+    "ja": "飲み込んで大きくなり王国を築こう"
+   }
+  },
   {
    "id": "boltpop",
    "pkg": "com.mpsstudios.boltpop",
