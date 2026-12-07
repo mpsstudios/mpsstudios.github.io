@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "base": "https://mpsstudios.github.io/",
  "games": [
   {
@@ -21,6 +21,46 @@
     "pl": "Połykaj, rośnij i buduj królestwo",
     "id": "Telan, tumbuh, dan bangun kerajaanmu",
     "ja": "飲み込んで大きくなり王国を築こう"
+   }
+  },
+  {
+   "id": "jellytower",
+   "pkg": "com.mpsstudios.jellytower",
+   "name": "Jelly Tower",
+   "icon": "img-jellytower-icon.webp",
+   "tag": {
+    "en": "Stack juicy jelly and build a candy town",
+    "el": "Στοίβαξε ζελεδάκια και χτίσε γλυκιά πόλη",
+    "es": "Apila gelatina y construye tu ciudad",
+    "pt-BR": "Empilhe gelatina e construa sua cidade",
+    "fr": "Empile la gelée et bâtis ta ville",
+    "de": "Gelee stapeln, Bonbonstadt bauen",
+    "it": "Impila gelatina e costruisci la città",
+    "ru": "Складывай желе и строй город",
+    "tr": "Jöle diz, şeker kasabanı kur",
+    "pl": "Układaj galaretkę i buduj miasto",
+    "id": "Susun jeli dan bangun kota permen",
+    "ja": "ゼリーを積んで甘い町を作ろう"
+   }
+  },
+  {
+   "id": "beaking",
+   "pkg": "com.mpsstudios.beaking",
+   "name": "Be A King 3D",
+   "icon": "img-beaking-icon.webp",
+   "tag": {
+    "en": "Build an empire of 30 realms",
+    "el": "Χτίσε μια αυτοκρατορία 30 βασιλείων",
+    "es": "Construye un imperio de 30 reinos",
+    "pt-BR": "Construa um império de 30 reinos",
+    "fr": "Bâtis un empire de 30 royaumes",
+    "de": "Baue ein Reich aus 30 Ländern",
+    "it": "Costruisci un impero di 30 regni",
+    "ru": "Построй империю из 30 королевств",
+    "tr": "30 diyarlık bir imparatorluk kur",
+    "pl": "Zbuduj imperium 30 królestw",
+    "id": "Bangun kekaisaran 30 kerajaan",
+    "ja": "30の王国の帝国を築こう"
    }
   },
   {
