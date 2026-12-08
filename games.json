@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "base": "https://mpsstudios.github.io/",
  "games": [
   {
@@ -109,18 +109,18 @@
    "name": "Starwake",
    "icon": "img-starwake-icon.webp",
    "tag": {
-    "en": "Idle story: wake 100 floating islands",
-    "el": "Idle ιστορία: ξύπνα 100 νησιά",
-    "es": "Historia idle: despierta 100 islas",
-    "pt-BR": "História idle: acorde 100 ilhas",
-    "fr": "Histoire idle : réveillez 100 îles",
-    "de": "Idle-Geschichte: wecke 100 Inseln",
-    "it": "Storia idle: risveglia 100 isole",
-    "ru": "Idle-история: разбуди 100 островов",
-    "tr": "Idle hikâye: 100 adayı uyandır",
-    "pl": "Historia idle: obudź 100 wysp",
-    "id": "Cerita idle: bangunkan 100 pulau",
-    "ja": "放置ストーリー：100の島を目覚めさせよう"
+    "en": "Idle story: wake 200 floating islands",
+    "el": "Idle ιστορία: ξύπνα 200 νησιά",
+    "es": "Historia idle: despierta 200 islas",
+    "pt-BR": "História idle: acorde 200 ilhas",
+    "fr": "Histoire idle : réveillez 200 îles",
+    "de": "Idle-Geschichte: wecke 200 Inseln",
+    "it": "Storia idle: risveglia 200 isole",
+    "ru": "Idle-история: разбуди 200 островов",
+    "tr": "Idle hikâye: 200 adayı uyandır",
+    "pl": "Historia idle: obudź 200 wysp",
+    "id": "Cerita idle: bangunkan 200 pulau",
+    "ja": "放置ストーリー：200の島を目覚めさせよう"
    }
   },
   {
