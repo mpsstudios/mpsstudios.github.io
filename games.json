@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "base": "https://mpsstudios.github.io/",
  "games": [
   {
@@ -49,18 +49,18 @@
    "name": "Be A King 3D",
    "icon": "img-beaking-icon.webp",
    "tag": {
-    "en": "Build an empire of 30 realms",
-    "el": "Χτίσε μια αυτοκρατορία 30 βασιλείων",
-    "es": "Construye un imperio de 30 reinos",
-    "pt-BR": "Construa um império de 30 reinos",
-    "fr": "Bâtis un empire de 30 royaumes",
-    "de": "Baue ein Reich aus 30 Ländern",
-    "it": "Costruisci un impero di 30 regni",
-    "ru": "Построй империю из 30 королевств",
-    "tr": "30 diyarlık bir imparatorluk kur",
-    "pl": "Zbuduj imperium 30 królestw",
-    "id": "Bangun kekaisaran 30 kerajaan",
-    "ja": "30の王国の帝国を築こう"
+    "en": "Build an empire of 36 realms",
+    "el": "Χτίσε μια αυτοκρατορία 36 βασιλείων",
+    "es": "Construye un imperio de 36 reinos",
+    "pt-BR": "Construa um império de 36 reinos",
+    "fr": "Bâtis un empire de 36 royaumes",
+    "de": "Baue ein Reich aus 36 Ländern",
+    "it": "Costruisci un impero di 36 regni",
+    "ru": "Построй империю из 36 королевств",
+    "tr": "36 diyarlık bir imparatorluk kur",
+    "pl": "Zbuduj imperium 36 królestw",
+    "id": "Bangun kekaisaran 36 kerajaan",
+    "ja": "36の王国の帝国を築こう"
    }
   },
   {
