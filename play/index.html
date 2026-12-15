@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Play in your browser — M.P.S. Studios</title>
+<meta name="description" content="Play M.P.S. Studios games free in your browser. No install. Get the full games free on Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Play M.P.S. Studios games in your browser">
+<meta property="og:description" content="Free, no install. Like it? Get the full game on Google Play.">
+<meta property="og:url" content="https://mpsstudios.github.io/play/">
+<meta property="og:image" content="https://mpsstudios.github.io/og-image.jpg">
+<link rel="icon" href="../favicon.png">
+<style>
+:root{--b1:#3d86ee;--b3:#9eeefc;--y:#fff36b;--ink:#0f1b3d;--ink2:#4a5677;--bg:#f5f8ff;--line:#e3eaf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+header{background:linear-gradient(135deg,#3d86ee,#9eeefc);color:#fff;padding:28px 20px 46px;text-align:center}
+header a.home{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:14px;opacity:.95}
+header a.home img{width:28px;height:28px}
+h1{font-size:clamp(26px,6vw,40px);margin:14px 0 6px;line-height:1.2}
+header p{font-size:16px;opacity:.95;max-width:560px;margin:0 auto}
+main{width:min(1000px,100% - 28px);margin:-26px auto 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+a.g{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 10px 14px;text-decoration:none;color:var(--ink);box-shadow:0 8px 22px rgba(20,50,130,.08);transition:transform .2s,box-shadow .2s}
+a.g:hover,a.g:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,50,130,.16)}
+a.g img{width:76px;height:76px;border-radius:18px}
+a.g b{font-size:15px;text-align:center;line-height:1.25;min-height:38px;display:flex;align-items:center}
+a.g span.p{background:var(--b1);color:#fff;font-weight:600;font-size:14px;border-radius:999px;padding:7px 18px;min-height:36px;display:inline-flex;align-items:center}
+a.g i{position:absolute;top:10px;right:10px;font-style:normal;font-size:11px;font-weight:700;background:var(--y);border-radius:999px;padding:2px 8px}
+footer{text-align:center;color:var(--ink2);font-size:13px;padding:0 20px 34px}
+footer a{color:var(--b1)}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../"><img src="../img-mps-face.svg" alt="">M.P.S. Studios</a>
+  <h1 id="t">Play in your browser</h1>
+  <p id="s">Free, no install. Like it? Get the full game on Google Play.</p>
+</header>
+<main id="grid"></main>
+<footer><span id="f">All games are free on Google Play.</span> · <a href="../" id="h">mpsstudios.github.io</a></footer>
+<script>
+var G=[
+ ['elixia','Elixia: Potion Sort','elixia'],
+ ['threesecondsbefore','3 Seconds Before','3sb'],
+ ['boltpop','Bolt Pop','boltpop'],
+ ['jugglehustle','Juggle Hustle 3D','jugglehustle'],
+ ['daywhirl','Daywhirl','daywhirl'],
+ ['starwake','Starwake','starwake'],
+ ['holekingdom','Hole Kingdom','holekingdom'],
+ ['sofiquiz','Sofi World Quiz','sofi'],
+ ['beaking','Be A King 3D','beaking'],
+ ['jellytower','Jelly Tower','jellytower'],
+ ['loopyisles','Loopy Isles','loopyisles',1]
+];
+var L={
+ en:['Play in your browser','Free, no install. Like it? Get the full game on Google Play.','Play','All games are free on Google Play.'],
+ el:['Παίξε στον browser','Δωρεάν, χωρίς εγκατάσταση. Σου άρεσε; Κατέβασε όλο το παιχνίδι από το Google Play.','Παίξε','Όλα τα παιχνίδια είναι δωρεάν στο Google Play.'],
+ es:['Juega en tu navegador','Gratis y sin instalar. ¿Te gusta? Descarga el juego completo en Google Play.','Jugar','Todos los juegos son gratis en Google Play.'],
+ pt:['Jogue no navegador','Grátis, sem instalar. Gostou? Baixe o jogo completo no Google Play.','Jogar','Todos os jogos são grátis no Google Play.'],
+ fr:['Joue dans ton navigateur','Gratuit, sans installation. Ça te plaît ? Télécharge le jeu complet sur Google Play.','Jouer','Tous les jeux sont gratuits sur Google Play.'],
+ de:['Im Browser spielen','Kostenlos, ohne Installation. Gefällt es dir? Hol dir das ganze Spiel bei Google Play.','Spielen','Alle Spiele sind kostenlos bei Google Play.'],
+ it:['Gioca nel browser','Gratis, senza installare. Ti piace? Scarica il gioco completo su Google Play.','Gioca','Tutti i giochi sono gratis su Google Play.'],
+ ru:['Играй в браузере','Бесплатно, без установки. Понравилось? Скачай полную игру в Google Play.','Играть','Все игры бесплатны в Google Play.'],
+ tr:['Tarayıcıda oyna','Ücretsiz, kurulum yok. Beğendin mi? Oyunun tamamını Google Play’den indir.','Oyna','Tüm oyunlar Google Play’de ücretsiz.'],
+ pl:['Graj w przeglądarce','Za darmo, bez instalacji. Podoba ci się? Pobierz pełną grę z Google Play.','Graj','Wszystkie gry są darmowe w Google Play.'],
+ id:['Main di browser','Gratis, tanpa instal. Suka? Unduh game lengkapnya di Google Play.','Main','Semua game gratis di Google Play.'],
+ ja:['ブラウザで遊ぼう','無料・インストール不要。気に入ったら Google Play で完全版をどうぞ。','プレイ','すべてのゲームは Google Play で無料です。']
+};
+var lg=(navigator.language||'en').toLowerCase(),k=lg.slice(0,2);if(!L[k])k='en';var T=L[k];
+document.documentElement.lang=k==='pt'?'pt-BR':k;
+document.getElementById('t').textContent=T[0];document.getElementById('s').textContent=T[1];document.getElementById('f').textContent=T[3];
+document.title=T[0]+' — M.P.S. Studios';
+var h='';G.forEach(function(g){h+='<a class="g" href="'+g[0]+'/"><img src="../img-'+g[2]+'-icon.webp" alt="" width="76" height="76" loading="lazy">'+(g[3]?'<i>18+</i>':'')+'<b>'+g[1]+'</b><span class="p">▶ '+T[2]+'</span></a>';});
+document.getElementById('grid').innerHTML=h;
+</script>
+</body>
+</html>
