@@ -1,8 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-19",
  "base": "https://mpsstudios.github.io/",
  "games": [
+  {
+   "id": "cheatonaut",
+   "pkg": "com.mpsstudios.cheatonaut",
+   "name": "Cheatonaut",
+   "icon": "img-cheatonaut-icon.webp",
+   "tag": {
+    "en": "Sneak in at night, pass the exam by day",
+    "el": "Μπες κρυφά τη νύχτα, γράψε άριστα το πρωί",
+    "es": "Cuélate de noche, aprueba de día",
+    "pt-BR": "Entre escondido à noite, passe de dia",
+    "fr": "Faufile-toi la nuit, réussis le jour",
+    "de": "Nachts reinschleichen, tags bestehen",
+    "it": "Intrufolati di notte, passa di giorno",
+    "ru": "Проберись ночью, сдай экзамен днём",
+    "tr": "Gece gizlice gir, gündüz sınavı geç",
+    "pl": "Zakradnij się nocą, zdaj za dnia",
+    "id": "Menyelinap malam, lulus ujian siang",
+    "ja": "夜に忍び込み、昼にテスト合格"
+   }
+  },
   {
    "id": "holekingdom",
    "pkg": "com.mpsstudios.holekingdom",
