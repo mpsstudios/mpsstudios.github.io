@@ -1,8 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "base": "https://mpsstudios.github.io/",
  "games": [
+  {
+   "id": "hourlock",
+   "pkg": "com.mpsstudios.hourlock",
+   "name": "Hourlock",
+   "icon": "img-hourlock-icon.webp",
+   "tag": {
+    "en": "A new escape room every day",
+    "el": "Νέο δωμάτιο απόδρασης κάθε μέρα",
+    "es": "Un escape room nuevo cada día",
+    "pt-BR": "Um escape room novo todo dia",
+    "fr": "Un nouvel escape game chaque jour",
+    "de": "Jeden Tag ein neuer Escape Room",
+    "it": "Una nuova escape room ogni giorno",
+    "ru": "Новый квест каждый день",
+    "tr": "Her gün yeni bir kaçış odası",
+    "pl": "Codziennie nowy escape room",
+    "id": "Escape room baru setiap hari",
+    "ja": "毎日新しい脱出ゲーム"
+   }
+  },
   {
    "id": "cheatonaut",
    "pkg": "com.mpsstudios.cheatonaut",
